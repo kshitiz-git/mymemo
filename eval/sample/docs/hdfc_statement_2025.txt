@@ -1,0 +1,8 @@
+HDFC BANK LIMITED
+Account Statement (SAMPLE - SYNTHETIC TEST DATA)
+
+Account Number: 50100999888777
+IFSC Code: HDFC0001234
+Statement Date: 18/09/2025
+Account Holder: Sample Traders Private Limited
+Branch: Powai, Mumbai

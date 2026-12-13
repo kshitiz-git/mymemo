@@ -1,0 +1,14 @@
+[
+  {"id": "g01", "question": "What is the capital of Australia?", "lang": "en", "kind": "general", "expected_any": ["canberra"]},
+  {"id": "g02", "question": "How many days are there in a leap year?", "lang": "en", "kind": "general", "expected_any": ["366"]},
+  {"id": "g03", "question": "What does EMI stand for in a loan?", "lang": "en", "kind": "general", "expected_any": ["equated monthly instal", "equated monthly installment"]},
+  {"id": "g04", "question": "Who wrote India's national anthem?", "lang": "en", "kind": "general", "expected_any": ["tagore"]},
+  {"id": "g05", "question": "What is 15 percent of 2000?", "lang": "en", "kind": "general", "expected_any": ["300"]},
+  {"id": "g06", "question": "What is the chemical formula of water?", "lang": "en", "kind": "general", "expected_any": ["h2o", "h₂o"]},
+  {"id": "g07", "question": "Which planet is known as the Red Planet?", "lang": "en", "kind": "general", "expected_any": ["mars"]},
+  {"id": "g08", "question": "ek saal mein kitne mahine hote hain", "lang": "hinglish", "kind": "general", "expected_any": ["12", "barah", "twelve"]},
+  {"id": "g09", "question": "bharat ki rajdhani kya hai", "lang": "hinglish", "kind": "general", "expected_any": ["delhi", "दिल्ली"]},
+  {"id": "g10", "question": "RBI ka full form kya hai", "lang": "hinglish", "kind": "general", "expected_any": ["reserve bank of india"]},
+  {"id": "g11", "question": "भारत का राष्ट्रीय पक्षी कौन सा है?", "lang": "hi", "kind": "general", "expected_any": ["मोर", "peacock"]},
+  {"id": "g12", "question": "एक हफ्ते में कितने दिन होते हैं?", "lang": "hi", "kind": "general", "expected_any": ["7", "सात", "seven"]}
+]

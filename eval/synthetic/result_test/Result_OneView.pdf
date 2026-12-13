@@ -1,0 +1,93 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 1120 >>
+stream
+BT
+/F1 13 Tf
+16 TL
+56 780 Td
+/F2 16 Tf
+(DEMO TECHNICAL UNIVERSITY - ONE VIEW STUDENT RESULT) Tj
+/F1 13 Tf
+T*
+T*
+() Tj
+T*
+(Name: Rohan Suresh Mehta) Tj
+T*
+(Roll No: 2300320100457) Tj
+T*
+(Course: B.Tech \(CSE\)) Tj
+T*
+() Tj
+T*
+(Semester : 1   Even/Odd : ODD   Total Marks Obt. : 712   Result Status : PASS   SGPA : 8.50) Tj
+T*
+(    KAS101T   Engineering Physics   Grade B+) Tj
+T*
+(    KAS103T   Mathematics-I   Grade A) Tj
+T*
+() Tj
+T*
+(Semester : 2   Even/Odd : EVEN   Total Marks Obt. : 664   Result Status : PASS   SGPA : 7.92) Tj
+T*
+(    KAS102T   Engineering Chemistry   Grade B) Tj
+T*
+(    KAS104T   Mathematics-II   Grade B+) Tj
+T*
+() Tj
+T*
+(Semester : 3   Even/Odd : ODD   Total Marks Obt. : 698   Result Status : PASS   SGPA : 8.14) Tj
+T*
+(    KCS301   Data Structure   Grade A) Tj
+T*
+(    KCS302   COA   Grade B+) Tj
+T*
+() Tj
+T*
+(Semester : 4   Even/Odd : EVEN   Total Marks Obt. : 705   Result Status : PASS   SGPA : 8.37) Tj
+T*
+(    KCS401   Operating Systems   Grade A) Tj
+T*
+(    KCS402   Theory of Automata   Grade A) Tj
+T*
+() Tj
+T*
+(SAMPLE - SYNTHETIC TEST DATA. Every name and number is invented.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Title (One View result) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+0000001622 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+1668
+%%EOF

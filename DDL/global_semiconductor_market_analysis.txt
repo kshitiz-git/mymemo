@@ -1,0 +1,13 @@
+GLOBAL SEMICONDUCTOR INDUSTRY ANALYSIS & REVENUE OUTLOOK (2025-2026)
+International Microelectronics Market Intelligence Briefing
+
+1. GLOBAL MARKET VALUATION & EXPANSION FORECAST
+The worldwide semiconductor industry is on track to reach a total market revenue of $630.8 billion in 2026, marking a 16.5 percent year-over-year surge from 2024 levels.
+- AI accelerator silicon and high-performance server processors accounted for $115 billion of total chip revenue.
+- Automotive microcontroller and power silicon segment generated $54.2 billion, registering 14.1 percent annual growth driven by electric vehicle powertrain adoption.
+- Foundry capacity utilization across leading-edge sub-5nm fabrication nodes reached 96.8 percent.
+
+2. ADVANCED PACKAGING & MEMORY ARCHITECTURES
+- Shipments of High Bandwidth Memory (HBM3e and next-gen HBM4 16-high stacks) grew by 82 percent to satisfy data center generative AI training requirements.
+- Commercial tape-outs for 2nm Gate-All-Around (GAA) nanosheet field-effect transistors entered initial high-volume production schedules.
+- Advanced CoWoS (Chip-on-Wafer-on-Substrate) packaging capacity expanded to 55,000 wafers per month by mid-2026.

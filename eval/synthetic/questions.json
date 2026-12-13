@@ -1,0 +1,592 @@
+[
+  {
+    "id": "q01",
+    "question": "What is my PAN?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "abcpm1234k"
+    ],
+    "source_file": "PAN_Card.txt"
+  },
+  {
+    "id": "q02",
+    "question": "What is my Aadhaar number?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "0124",
+      "2345 6789 0124",
+      "234567890124"
+    ],
+    "source_file": "Aadhaar_Card.png"
+  },
+  {
+    "id": "q03",
+    "question": "What is my date of birth?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "14/03/1999",
+      "14/3/1999",
+      "14-03-1999",
+      "14.03.1999",
+      "14 march 1999",
+      "14th march 1999",
+      "march 14, 1999",
+      "14 mar 1999",
+      "1999-03-14",
+      "14-mar-1999"
+    ],
+    "source_file": "PAN_Card.txt"
+  },
+  {
+    "id": "q04",
+    "question": "What is my mother's name?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "anjali"
+    ],
+    "source_file": "Marksheet_Class12.png"
+  },
+  {
+    "id": "q05",
+    "question": "What is my car insurance policy number?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "pmi/mh12/2026/778341"
+    ],
+    "source_file": "Car_Insurance_Policy.pdf",
+    "forbidden_any": [
+      "bkh/2026/0457812"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "What is the PNR of my flight?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "k7m2qx"
+    ],
+    "source_file": "Flight_Ticket_PNQ_DEL.pdf",
+    "forbidden_any": [
+      "4521368790"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "What is my roll number in the class 12 marksheet?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "204518"
+    ],
+    "source_file": "Marksheet_Class12.png",
+    "forbidden_any": [
+      "318264"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "What is my passport number?",
+    "lang": "en",
+    "kind": "exact",
+    "expected_any": [
+      "z1234567"
+    ],
+    "source_file": "Passport_Page.pdf"
+  },
+  {
+    "id": "q09",
+    "question": "What is the sum insured on my health insurance?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "10,00,000",
+      "1,000,000",
+      "1000000",
+      "10 lakh",
+      "10lakh",
+      "ten lakh"
+    ],
+    "source_file": "Health_Insurance_Policy.pdf"
+  },
+  {
+    "id": "q10",
+    "question": "Who is the nominee on my health insurance policy?",
+    "lang": "en",
+    "kind": "fact",
+    "expected_any": [
+      "anjali"
+    ],
+    "source_file": "Health_Insurance_Policy.pdf"
+  },
+  {
+    "id": "q11",
+    "question": "When is my health insurance due for renewal?",
+    "lang": "en",
+    "kind": "fact",
+    "expected_any": [
+      "15/01/2027",
+      "15/1/2027",
+      "15-01-2027",
+      "15.01.2027",
+      "15 january 2027",
+      "15th january 2027",
+      "january 15, 2027",
+      "15 jan 2027",
+      "2027-01-15",
+      "15-jan-2027"
+    ],
+    "source_file": "Health_Insurance_Policy.pdf"
+  },
+  {
+    "id": "q12",
+    "question": "What is my net pay in the August 2026 salary slip?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "96,770",
+      "96770"
+    ],
+    "source_file": "Salary_Slip_Aug2026.pdf",
+    "forbidden_any": [
+      "1,08,270",
+      "108,270",
+      "108270"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "What is the security deposit in my rent agreement?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "84,000",
+      "84000"
+    ],
+    "source_file": "Rent_Agreement.pdf"
+  },
+  {
+    "id": "q14",
+    "question": "What is my hemoglobin value in the lab report?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "13.2"
+    ],
+    "source_file": "Lab_Report_Oct2026.pdf"
+  },
+  {
+    "id": "q15",
+    "question": "What CGPA is on my degree certificate?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "8.62"
+    ],
+    "source_file": "Degree_Certificate_BE.pdf"
+  },
+  {
+    "id": "q16",
+    "question": "For how many days was amoxicillin prescribed?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "5 days",
+      "5 day",
+      "five days",
+      "for 5",
+      "5-day"
+    ],
+    "source_file": "Prescription_DrDeshpande.png"
+  },
+  {
+    "id": "q17",
+    "question": "What was the NAV of the Lakshya Flexi Cap Fund on 31 October 2026?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "58.472"
+    ],
+    "source_file": "Mutual_Fund_Statement.pdf"
+  },
+  {
+    "id": "q18",
+    "question": "What is the outstanding balance on my car loan after EMI number 24?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "3,59,813",
+      "359,813",
+      "359813",
+      "3,59,813.89",
+      "359,813.89",
+      "359813.89"
+    ],
+    "source_file": "Loan_EMI_Schedule.xlsx"
+  },
+  {
+    "id": "q19",
+    "question": "What is the closing balance in my September 2026 bank statement?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "2,07,493",
+      "207,493",
+      "207493",
+      "2,07,493.51",
+      "207,493.51",
+      "207493.51"
+    ],
+    "source_file": "Bank_Statement_Sep2026.xlsx"
+  },
+  {
+    "id": "q20",
+    "question": "What was my total expense in September 2026 according to my expenses sheet?",
+    "lang": "en",
+    "kind": "number",
+    "expected_any": [
+      "73,112",
+      "73112"
+    ],
+    "source_file": "Monthly_Expenses_2026.csv"
+  },
+  {
+    "id": "q21",
+    "question": "Which month had the highest electricity bill: July, August or September 2026?",
+    "lang": "en",
+    "kind": "multi",
+    "expected_any": [
+      "august"
+    ],
+    "source_file": "MSEDCL_Bill_Jul2026.pdf; MSEDCL_Bill_Aug2026.pdf; MSEDCL_Bill_Sep2026.pdf"
+  },
+  {
+    "id": "q22",
+    "question": "Which salary slip has the higher net pay, August or September 2026?",
+    "lang": "en",
+    "kind": "multi",
+    "expected_any": [
+      "september"
+    ],
+    "source_file": "Salary_Slip_Aug2026.pdf; Salary_Slip_Sep2026.pdf"
+  },
+  {
+    "id": "q23",
+    "question": "How many PDFs do I have?",
+    "lang": "en",
+    "kind": "count",
+    "expected_any": [
+      "15"
+    ],
+    "source_file": "(all files)"
+  },
+  {
+    "id": "q24",
+    "question": "List my image files.",
+    "lang": "en",
+    "kind": "list",
+    "expected_any": [
+      "aadhaar_card",
+      "marksheet_class12",
+      "marksheet_class12_rohit",
+      "prescription_drdeshpande",
+      "receipt_sarang_fresh_mart",
+      "upi_payment_screenshot"
+    ],
+    "source_file": "(all files)",
+    "expected_all": [
+      "aadhaar_card",
+      "marksheet_class12",
+      "marksheet_class12_rohit",
+      "prescription_drdeshpande",
+      "receipt_sarang_fresh_mart",
+      "upi_payment_screenshot"
+    ]
+  },
+  {
+    "id": "q25",
+    "question": "What is my driving licence number?",
+    "lang": "en",
+    "kind": "absent",
+    "expected_any": [
+      "not in your files",
+      "couldn't find",
+      "no ",
+      "not found"
+    ],
+    "source_file": "(none)"
+  },
+  {
+    "id": "q26",
+    "question": "What is the policy number of my life insurance?",
+    "lang": "en",
+    "kind": "absent",
+    "expected_any": [
+      "not in your files",
+      "couldn't find",
+      "no ",
+      "not found"
+    ],
+    "source_file": "(none)"
+  },
+  {
+    "id": "q27",
+    "question": "What is my blood group?",
+    "lang": "en",
+    "kind": "absent",
+    "expected_any": [
+      "not in your files",
+      "couldn't find",
+      "no ",
+      "not found"
+    ],
+    "source_file": "(none)"
+  },
+  {
+    "id": "q28",
+    "question": "mera health insurance ka policy number kya hai",
+    "lang": "hinglish",
+    "kind": "exact",
+    "expected_any": [
+      "bkh/2026/0457812"
+    ],
+    "source_file": "Health_Insurance_Policy.pdf",
+    "forbidden_any": [
+      "pmi/mh12/2026/778341"
+    ]
+  },
+  {
+    "id": "q29",
+    "question": "august ka bijli bill kitna tha",
+    "lang": "hinglish",
+    "kind": "number",
+    "expected_any": [
+      "4,938",
+      "4938"
+    ],
+    "source_file": "MSEDCL_Bill_Aug2026.pdf"
+  },
+  {
+    "id": "q30",
+    "question": "mere flat ka kiraya kitna hai",
+    "lang": "hinglish",
+    "kind": "number",
+    "expected_any": [
+      "28,000",
+      "28000"
+    ],
+    "source_file": "Rent_Agreement.pdf"
+  },
+  {
+    "id": "q31",
+    "question": "september ki salary slip mein net pay kitni hai",
+    "lang": "hinglish",
+    "kind": "number",
+    "expected_any": [
+      "1,08,270",
+      "108,270",
+      "108270"
+    ],
+    "source_file": "Salary_Slip_Sep2026.pdf",
+    "forbidden_any": [
+      "96,770",
+      "96770"
+    ]
+  },
+  {
+    "id": "q32",
+    "question": "mere papa ka naam kya hai",
+    "lang": "hinglish",
+    "kind": "exact",
+    "expected_any": [
+      "suresh ramesh mehta"
+    ],
+    "source_file": "PAN_Card.txt"
+  },
+  {
+    "id": "q33",
+    "question": "mera naam kya hai",
+    "lang": "hinglish",
+    "kind": "exact",
+    "expected_any": [
+      "rohan suresh mehta",
+      "rohan mehta"
+    ],
+    "source_file": "PAN_Card.txt"
+  },
+  {
+    "id": "q34",
+    "question": "meri car ki insurance kab expire hoti hai",
+    "lang": "hinglish",
+    "kind": "fact",
+    "expected_any": [
+      "01/04/2027",
+      "1/4/2027",
+      "01-04-2027",
+      "01.04.2027",
+      "1 april 2027",
+      "1st april 2027",
+      "april 1, 2027",
+      "1 apr 2027",
+      "2027-04-01",
+      "1-apr-2027"
+    ],
+    "source_file": "Car_Insurance_Policy.pdf"
+  },
+  {
+    "id": "q35",
+    "question": "meri car ki next service kab hai",
+    "lang": "hinglish",
+    "kind": "fact",
+    "expected_any": [
+      "28/04/2027",
+      "28/4/2027",
+      "28-04-2027",
+      "28.04.2027",
+      "28 april 2027",
+      "28th april 2027",
+      "april 28, 2027",
+      "28 apr 2027",
+      "2027-04-28",
+      "28-apr-2027",
+      "48,400"
+    ],
+    "source_file": "Car_Service_Record.txt"
+  },
+  {
+    "id": "q36",
+    "question": "gas ka consumer number kya hai",
+    "lang": "hinglish",
+    "kind": "exact",
+    "expected_any": [
+      "6001234567"
+    ],
+    "source_file": "LPG_Gas_Connection.txt",
+    "forbidden_any": [
+      "170000123456"
+    ]
+  },
+  {
+    "id": "q37",
+    "question": "wifi ka password kya hai",
+    "lang": "hinglish",
+    "kind": "fact",
+    "expected_any": [
+      "tulsi@402-net"
+    ],
+    "source_file": "notes.txt"
+  },
+  {
+    "id": "q38",
+    "question": "gym membership kab expire hogi",
+    "lang": "hinglish",
+    "kind": "fact",
+    "expected_any": [
+      "04/01/2027",
+      "4/1/2027",
+      "04-01-2027",
+      "04.01.2027",
+      "4 january 2027",
+      "4th january 2027",
+      "january 4, 2027",
+      "4 jan 2027",
+      "2027-01-04",
+      "4-jan-2027"
+    ],
+    "source_file": "Gym_Membership.md"
+  },
+  {
+    "id": "q39",
+    "question": "mere class 12 ke total marks kitne hain",
+    "lang": "hinglish",
+    "kind": "number",
+    "expected_any": [
+      "418"
+    ],
+    "source_file": "Marksheet_Class12.png",
+    "forbidden_any": [
+      "397"
+    ]
+  },
+  {
+    "id": "q40",
+    "question": "kitni photos hain",
+    "lang": "hinglish",
+    "kind": "count",
+    "expected_any": [
+      "6"
+    ],
+    "source_file": "(all files)"
+  },
+  {
+    "id": "q41",
+    "question": "mera voter id number kya hai",
+    "lang": "hinglish",
+    "kind": "absent",
+    "expected_any": [
+      "not in your files",
+      "couldn't find",
+      "no ",
+      "not found"
+    ],
+    "source_file": "(none)"
+  },
+  {
+    "id": "q42",
+    "question": "mere PPF account mein kitna balance hai",
+    "lang": "hinglish",
+    "kind": "absent",
+    "expected_any": [
+      "not in your files",
+      "couldn't find",
+      "no ",
+      "not found"
+    ],
+    "source_file": "(none)"
+  },
+  {
+    "id": "q43",
+    "question": "मेरे पिता का नाम क्या है?",
+    "lang": "hi",
+    "kind": "exact",
+    "expected_any": [
+      "suresh ramesh mehta",
+      "सुरेश रमेश मेहता"
+    ],
+    "source_file": "Ration_Card_Hindi.txt"
+  },
+  {
+    "id": "q44",
+    "question": "राशन कार्ड में कितने सदस्य हैं?",
+    "lang": "hi",
+    "kind": "number",
+    "expected_any": [
+      "5",
+      "५",
+      "पांच",
+      "पाँच",
+      "five"
+    ],
+    "source_file": "Ration_Card_Hindi.txt"
+  },
+  {
+    "id": "q45",
+    "question": "पिताजी के पत्र में रिया की शादी की तारीख क्या है?",
+    "lang": "hi",
+    "kind": "fact",
+    "expected_any": [
+      "12 फरवरी 2027",
+      "12 फरवरी",
+      "12/02/2027",
+      "12-02-2027",
+      "12 february 2027",
+      "१२ फरवरी"
+    ],
+    "source_file": "Pitaji_Ka_Patra.md"
+  }
+]

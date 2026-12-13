@@ -1,0 +1,13 @@
+FIBERNEST BROADBAND - TAX INVOICE
+
+Customer Name: Rohan Suresh Mehta
+Customer ID: FN-PUN-0048213
+Invoice No.: FN/10/2026/55512
+Billing Period: 01/10/2026 to 31/10/2026
+Plan: Fiber 100 Mbps unlimited
+Base Charge: Rs. 1,000.00
+GST (18%): Rs. 180.00
+Total Amount: Rs. 1,180.00
+Due Date: 10/11/2026
+Status: PAID on 06/11/2026 by UPI
+SAMPLE - SYNTHETIC TEST DATA. Every name and number in this document is invented.

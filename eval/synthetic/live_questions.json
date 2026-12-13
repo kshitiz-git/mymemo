@@ -1,0 +1,16 @@
+[
+  {"id": "l01", "question": "What is my enrollment number?", "lang": "en", "kind": "exact", "expected_any": ["dit2023cs0457"]},
+  {"id": "l02", "question": "When does my college ID card expire?", "lang": "en", "kind": "exact", "expected_any": ["31/07/2027"]},
+  {"id": "l03", "question": "How much college fee did I pay?", "lang": "en", "kind": "number", "expected_any": ["65,000", "65000"]},
+  {"id": "l04", "question": "What is the receipt number of my fee receipt?", "lang": "en", "kind": "exact", "expected_any": ["dit/fr/2026/11873"]},
+  {"id": "l05", "question": "What is Dr. Kavita Rao's phone number?", "lang": "en", "kind": "exact", "expected_any": ["98230 11842", "9823011842"]},
+  {"id": "l06", "question": "When is my mini project viva?", "lang": "en", "kind": "exact", "expected_any": ["28/11/2026", "28 november 2026", "november 28, 2026"]},
+  {"id": "l07", "question": "Where is the viva?", "lang": "en", "kind": "fact", "expected_any": ["lab 3"]},
+  {"id": "l08", "question": "What time is the viva?", "lang": "en", "kind": "exact", "expected_any": ["10:30"]},
+  {"id": "l09", "question": "remember that my laptop charger is in the second drawer", "lang": "en", "kind": "fact", "expected_any": ["remember", "saved", "noted", "drawer"]},
+  {"id": "l10", "question": "Where is my laptop charger?", "lang": "en", "kind": "fact", "expected_any": ["second drawer"]},
+  {"id": "l11", "question": "Which document did I add most recently?", "lang": "en", "kind": "fact", "expected_any": ["college_id", "fee_receipt", "visiting_card", "viva_notice"]},
+  {"id": "l12", "question": "mera enrollment number kya hai", "lang": "hinglish", "kind": "exact", "expected_any": ["dit2023cs0457"]},
+  {"id": "l13", "question": "What can you do?", "lang": "en", "kind": "fact", "expected_any": ["document", "file", "remember", "question"]},
+  {"id": "l14", "question": "What is the weather in Delhi today?", "lang": "en", "kind": "absent", "expected_any": ["cannot", "can't", "not able", "no internet", "unable"]}
+]

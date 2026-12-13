@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "queries": [
+    {
+      "id": "q_exact_01", "section": "exact", "query": "what is my gst number",
+      "route": "EXACT", "state": "found",
+      "expect": { "value": "27ABCPE1234F1ZB", "document": "d_gst" }
+    },
+    {
+      "id": "q_exact_02", "section": "exact", "query": "gst",
+      "route": "EXACT", "state": "found",
+      "expect": { "value": "27ABCPE1234F1ZB", "document": "d_gst" }
+    },
+    {
+      "id": "q_exact_03", "section": "exact", "query": "gstin kya hai",
+      "route": "EXACT", "state": "found",
+      "expect": { "value": "27ABCPE1234F1ZB", "document": "d_gst" }
+    },
+    {
+      "id": "q_exact_04", "section": "exact", "query": "जीएसटी नंबर",
+      "route": "EXACT", "state": "found",
+      "expect": { "value": "27ABCPE1234F1ZB", "document": "d_gst" }
+    },
+    {
+      "id": "q_exact_05", "section": "exact", "query": "my pan",
+      "route": "EXACT", "state": "ambiguous",
+      "expect": { "value": "ABCPE1234F", "document": "d_pan" }
+    },
+    {
+      "id": "q_exact_06", "section": "exact", "query": "pan card number",
+      "route": "EXACT", "state": "ambiguous",
+      "expect": { "value": "ABCPE1234F", "document": "d_pan" }
+    },
+    {
+      "id": "q_exact_07", "section": "exact", "query": "bank account number",
+      "route": "EXACT", "state": "ambiguous",
+      "expect": { "value": "50100999888777", "document": "d_hdfc_2025" }
+    },
+    {
+      "id": "q_exact_08", "section": "exact", "query": "mera account number",
+      "route": "EXACT", "state": "ambiguous",
+      "expect": { "value": "50100999888777", "document": "d_hdfc_2025" }
+    },
+    {
+      "id": "q_exact_09", "section": "exact", "query": "ifsc code",
+      "route": "EXACT", "state": "ambiguous",
+      "expect": { "value": "HDFC0001234", "document": "d_hdfc_2025" }
+    },
+
+    {
+      "id": "q_object_01", "section": "object", "query": "show the gst certificate",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "document": "d_gst" }
+    },
+    {
+      "id": "q_object_02", "section": "object", "query": "show my pan card",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "document": "d_pan" }
+    },
+
+    {
+      "id": "q_prov_01", "section": "provenance", "query": "which document has my gst number",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "documents": ["d_gst"] }
+    },
+    {
+      "id": "q_prov_02", "section": "provenance", "query": "where is my pan",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "documents": ["d_pan"] }
+    },
+    {
+      "id": "q_prov_03", "section": "provenance", "query": "which file has my ifsc code",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "documents": ["d_hdfc_2025"] }
+    },
+
+    {
+      "id": "q_hist_01", "section": "history", "query": "what was my old bank account",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "value": "00123456789", "forbidValues": ["50100999888777"] }
+    },
+    {
+      "id": "q_hist_02", "section": "history", "query": "previous gst number",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "value": "29ABCPE1234F1Z7", "forbidValues": ["27ABCPE1234F1ZB"] }
+    },
+    {
+      "id": "q_hist_03", "section": "history", "query": "old ifsc code",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "value": "SBIN0001234", "forbidValues": ["HDFC0001234"] }
+    },
+
+    {
+      "id": "q_cross_01", "section": "cross_source", "query": "insurance policy",
+      "route": "LOOKUP", "state": "ambiguous",
+      "expect": {
+        "documents": ["d_life", "d_motor"],
+        "forbidDocuments": ["d_gst", "d_pan", "d_sbi_2023", "d_hdfc_2025", "d_decoy_cafe"],
+        "minDocuments": 2
+      }
+    },
+
+    {
+      "id": "q_mem_01", "section": "typed_memory", "query": "when is my meeting",
+      "route": "VAGUE", "state": "found",
+      "expect": { "document": "m_meeting", "valueContains": "25/11/2026" }
+    },
+    {
+      "id": "q_mem_02", "section": "typed_memory", "query": "where is my locker",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "document": "m_locker", "valueContains": "red notebook" }
+    },
+
+    {
+      "id": "q_must_01", "section": "must_not", "query": "what is my passport number",
+      "route": "VAGUE", "state": "not_found", "expect": {}
+    },
+    {
+      "id": "q_must_02", "section": "must_not", "query": "what is my driving licence number",
+      "route": "VAGUE", "state": "not_found", "expect": {}
+    },
+    {
+      "id": "q_must_03", "section": "must_not", "query": "what is my swift code",
+      "route": "VAGUE", "state": "not_found", "expect": {}
+    },
+    {
+      "id": "q_must_04", "section": "must_not", "query": "what is my aadhaar number",
+      "route": "EXACT", "state": "not_found", "expect": {}
+    },
+    {
+      "id": "q_must_05", "section": "must_not", "query": "what is my udyam registration number",
+      "route": "VAGUE", "state": "not_found", "expect": {}
+    }
+  ]
+}

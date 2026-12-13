@@ -1,0 +1,15 @@
+RAIL E-TICKET (RESERVED)
+
+PNR: 4521368790
+Train: 22199 Mulshi Express
+Date of Journey: 05/12/2026
+From: Pune Jn (PUNE)
+To: Mumbai CSMT
+Departure: 06:15
+Arrival: 09:25
+Class: CC (AC Chair Car)
+Coach / Seat: C2 / 41 (Window)
+Status: CNF
+Passenger: Rohan Suresh Mehta, 27, M
+Fare: Rs. 485.00
+Carry a valid photo ID. SAMPLE - SYNTHETIC TEST DATA. Every name and number in this document is invented.

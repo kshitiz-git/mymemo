@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">M0 app icon</title>
+  <desc id="desc">A monochrome M set within a zero-shaped archive ring, representing private memory kept on-device.</desc>
+
+  <!-- M0 is dark-first: these tokens deliberately match the approved product design system. -->
+  <rect width="1024" height="1024" rx="224" fill="#0B0B0C"/>
+  <rect x="48" y="48" width="928" height="928" rx="184" fill="#141416" stroke="#232326" stroke-width="4"/>
+
+  <!-- The ring is the zero / protected container. -->
+  <circle cx="512" cy="512" r="316" fill="none" stroke="#FAFAFA" stroke-width="58"/>
+
+  <!-- The M is drawn as one continuous, rounded memory trace. -->
+  <path
+    d="M352 690V356L512 558L672 356V690"
+    fill="none"
+    stroke="#FAFAFA"
+    stroke-width="58"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+</svg>

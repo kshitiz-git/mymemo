@@ -1,0 +1,8 @@
+[
+  {"id": "v1", "question": "When does my ID card expire?", "lang": "en", "kind": "exact", "expected_any": ["31/07/2027"]},
+  {"id": "v2", "question": "What is the expiry date of my college ID card?", "lang": "en", "kind": "exact", "expected_any": ["31/07/2027"]},
+  {"id": "v3", "question": "Till when is my student identity card valid?", "lang": "en", "kind": "exact", "expected_any": ["31/07/2027"]},
+  {"id": "v4", "question": "What is the validity of my identity card?", "lang": "en", "kind": "exact", "expected_any": ["31/07/2027"]},
+  {"id": "v5", "question": "What is my date of birth on my ID card?", "lang": "en", "kind": "exact", "expected_any": ["14/03/1999"]},
+  {"id": "v6", "question": "What is the emergency contact on my ID card?", "lang": "en", "kind": "exact", "expected_any": ["98220 41537", "9822041537"]}
+]

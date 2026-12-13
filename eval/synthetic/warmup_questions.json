@@ -1,0 +1,4 @@
+[
+ {"id": "w1", "question": "What is my PAN?", "lang": "en", "kind": "exact", "expected_any": ["abcpm1234k"]},
+ {"id": "w2", "question": "How many PDFs do I have?", "lang": "en", "kind": "count", "expected_any": ["15"]}
+]

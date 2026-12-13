@@ -1,0 +1,18 @@
+VISHWAS ELECTRONICS - TAX INVOICE
+
+Sarang Nagar, Pune
+Invoice No.: VE/10/2026/0412
+Date: 02/10/2026
+Customer: Rohan Suresh Mehta
+
+Item                      Qty   Amount (Rs.)
+--------------------------------------------
+Wireless Mouse              1         799.00
+USB-C Cable 1m              1         399.00
+
+Subtotal: Rs. 1,198.00
+GST (18%): Rs. 215.64
+Round Off: Rs. 0.36
+Total Paid: Rs. 1,414.00
+Warranty: 12 months on the mouse, 6 months on the cable
+SAMPLE - SYNTHETIC TEST DATA. Every name and number in this document is invented.

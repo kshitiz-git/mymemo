@@ -1,0 +1,8 @@
+FORM GST REG-06
+GOVERNMENT OF INDIA
+Registration Certificate (SAMPLE - SYNTHETIC TEST DATA)
+
+GSTIN: 29ABCPE1234F1Z7
+Legal Name: Sample Traders Private Limited
+Date of Issue: 20/08/2022
+Principal Place of Business: 7 Demo Street, Whitefield, Bengaluru 560066

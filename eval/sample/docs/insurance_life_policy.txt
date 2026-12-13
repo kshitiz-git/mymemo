@@ -1,0 +1,8 @@
+SAMPLE LIFE INSURANCE COMPANY (SYNTHETIC TEST DATA)
+Life Insurance Policy Schedule
+
+Policy Number: TST-LIFE-2026-004455
+Policyholder: Test User Sample
+Policy Start Date: 21/01/2026
+Sum Assured: INR 1500000
+Premium: INR 18000 per year

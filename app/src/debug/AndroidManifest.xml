@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: lets a developer ask M0 a question over adb to time answers on a real phone.
+     Guarded by DUMP, which the adb shell holds and ordinary apps cannot get. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <receiver
+            android:name="app.m0.debug.DebugAskReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="app.m0.debug.ASK" />
+            </intent-filter>
+        </receiver>
+        <!-- Evaluation copy only: imports the made-up corpus pushed to files/corpus. -->
+        <receiver
+            android:name="app.m0.debug.DebugImportReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="app.m0.debug.IMPORT" />
+            </intent-filter>
+        </receiver>
+        <!-- Logs the time of the reader's last answers (numbers and answer kinds only). -->
+        <receiver
+            android:name="app.m0.debug.DebugLatencyReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="app.m0.debug.LATENCY" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

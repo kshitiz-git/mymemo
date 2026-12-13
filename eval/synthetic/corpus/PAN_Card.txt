@@ -1,0 +1,9 @@
+INCOME TAX DEPARTMENT - GOVT. OF INDIA
+
+Permanent Account Number Card (SAMPLE - SYNTHETIC TEST DATA)
+
+PAN: ABCPM1234K
+Name: ROHAN SURESH MEHTA
+Father's Name: SURESH RAMESH MEHTA
+Date of Birth: 14/03/1999
+Signature of cardholder: ________   Every value here is invented.

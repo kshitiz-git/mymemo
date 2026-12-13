@@ -1,0 +1,22 @@
+[
+  {"id": "d01", "question": "What is my PAN?", "lang": "en", "kind": "exact", "expected_any": ["abcpm1234k"]},
+  {"id": "d02", "question": "What is my passport number?", "lang": "en", "kind": "exact", "expected_any": ["z1234567"]},
+  {"id": "d03", "question": "What is my mother's name?", "lang": "en", "kind": "fact", "expected_any": ["anjali"]},
+  {"id": "d04", "question": "Who is the nominee on my health insurance policy?", "lang": "en", "kind": "fact", "expected_any": ["anjali suresh mehta"]},
+  {"id": "d05", "question": "What is the sum insured on my health insurance?", "lang": "en", "kind": "number", "expected_any": ["10,00,000", "1000000", "ten lakh"]},
+  {"id": "d06", "question": "What is my net pay in the August 2026 salary slip?", "lang": "en", "kind": "number", "expected_any": ["96,770", "96770"]},
+  {"id": "d07", "question": "What is the security deposit in my rent agreement?", "lang": "en", "kind": "number", "expected_any": ["84,000", "84000"]},
+  {"id": "d08", "question": "What is my hemoglobin value in the lab report?", "lang": "en", "kind": "number", "expected_any": ["13.2"]},
+  {"id": "d09", "question": "What CGPA is on my degree certificate?", "lang": "en", "kind": "number", "expected_any": ["8.62"]},
+  {"id": "d10", "question": "When does my car insurance expire?", "lang": "en", "kind": "exact", "expected_any": ["01/04/2027"]},
+  {"id": "d11", "question": "When does my gym membership expire?", "lang": "en", "kind": "exact", "expected_any": ["04/01/2027"]},
+  {"id": "d12", "question": "What is the expiry date of my passport?", "lang": "en", "kind": "exact", "expected_any": ["09/02/2032"]},
+  {"id": "d13", "question": "What is my driving licence number?", "lang": "en", "kind": "absent", "expected_any": ["cannot check", "do not have access"]},
+  {"id": "d14", "question": "When does my PUC certificate expire?", "lang": "en", "kind": "exact", "expected_any": ["23/11/2027"]},
+  {"id": "d15", "question": "Which document did I add most recently?", "lang": "en", "kind": "fact", "expected_any": ["broadband_bill_nov2026", "puc_certificate_nov2026"]},
+  {"id": "d16", "question": "What is the total amount of my latest broadband bill?", "lang": "en", "kind": "number", "expected_any": ["1,652", "1652"]},
+  {"id": "d17", "question": "मेरे पिता का नाम क्या है?", "lang": "hi", "kind": "fact", "expected_any": ["suresh ramesh mehta"]},
+  {"id": "d18", "question": "mere papa ka naam kya hai", "lang": "hinglish", "kind": "fact", "expected_any": ["suresh ramesh mehta"]},
+  {"id": "d19", "question": "wifi ka password kya hai", "lang": "hinglish", "kind": "exact", "expected_any": ["tulsi@402-net"]},
+  {"id": "d20", "question": "राशन कार्ड में कितने सदस्य हैं?", "lang": "hi", "kind": "count", "expected_any": ["5 members", "five"]}
+]

@@ -1,0 +1,9 @@
+[
+  {"id": "r1", "question": "What was my SGPA in semester 1?", "lang": "en", "kind": "number", "expected_any": ["8.50", "8.5"], "forbidden_any": ["7.92", "8.14", "8.37"]},
+  {"id": "r2", "question": "sem 2 ka sgpa kya hai", "lang": "hinglish", "kind": "number", "expected_any": ["7.92"]},
+  {"id": "r3", "question": "What is my SGPA in the 3rd semester?", "lang": "en", "kind": "number", "expected_any": ["8.14"]},
+  {"id": "r4", "question": "What is my SGPA?", "lang": "en", "kind": "number", "expected_any": ["8.50", "7.92", "8.14", "8.37"]},
+  {"id": "r5", "question": "What was my SGPA in semester 6?", "lang": "en", "kind": "absent", "expected_any": ["couldn't find", "not find", "not found"]},
+  {"id": "r6", "question": "What CGPA is on my degree certificate?", "lang": "en", "kind": "number", "expected_any": ["8.62"]},
+  {"id": "r7", "question": "What is my roll number in my result?", "lang": "en", "kind": "exact", "expected_any": ["2300320100457"]}
+]

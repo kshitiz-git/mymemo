@@ -1,0 +1,8 @@
+SAMPLE CAFE (SYNTHETIC TEST DATA)
+Bill of supply
+
+Item            Qty    Amount
+Filter coffee   2      120.00
+Veg sandwich    1      95.00
+Total                  215.00
+Thank you, visit again

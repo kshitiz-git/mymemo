@@ -1,0 +1,31 @@
+# Build outputs
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+# Workspace-local toolchains and caches
+.android-local/
+.android-user-home/
+.gradle-user-home/
+.java-user-home/
+.tooling/
+.firecrawl/
+.idea/
+local.properties
+# Vendored clone with its own git history (pinned commit recorded in docs/KITNA_REH_GAYA.md)
+third_party/llama.cpp/
+# Model weights and local data
+*.gguf
+*.db
+*.db-wal
+*.db-shm
+# Crash dumps and screenshots
+hs_err_pid*.log
+replay_pid*.log
+screen_*.png
+.artifacts/
+extract/bin/
+.cxx/
+.vscode/
+.claude/worktrees/

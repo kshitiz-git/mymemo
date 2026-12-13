@@ -1,0 +1,17 @@
+VACCINATION RECORD
+
+Name: Rohan Suresh Mehta
+Date of Birth: 14/03/1999
+Clinic: Deshpande Family Clinic, Sarang Nagar
+
+Date        Vaccine             Dose             Place
+-------------------------------------------------------------------------
+14/06/2021  COVID-19            Dose 1           Govt. Centre, Baner
+12/09/2021  COVID-19            Dose 2           Govt. Centre, Baner
+20/01/2022  COVID-19            Precaution dose  Sunrise Hospital
+05/03/2023  Typhoid conjugate   Single dose      Deshpande Family Clinic
+17/08/2024  Tetanus (Td)        Booster          Deshpande Family Clinic
+10/10/2025  Influenza           Annual           Deshpande Family Clinic
+
+Next Due: Influenza, October 2026
+SAMPLE - SYNTHETIC TEST DATA. Every name and number in this document is invented.

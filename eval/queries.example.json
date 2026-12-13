@@ -1,0 +1,62 @@
+{
+  "note": "Structure of S:\\M0-eval\\queries.json, written against manifest.example.json. One query per kind of assertion; the real set has ~120 (EVAL_GOLDEN_SET.md section 3). Section keys: exact, object, provenance, history, cross_source, typed_memory, must_not. route: EXACT | LOOKUP | VAGUE. state: found | ambiguous | not_found. The 'expect' object fields are listed in docs/07-quality/EVAL_GOLDEN_SET.md.",
+  "version": 1,
+  "queries": [
+    {
+      "id": "q_exact_gst", "section": "exact", "query": "what is my gst number",
+      "route": "EXACT", "state": "found",
+      "expect": { "value": "27ABCPE1234F1ZB", "document": "d_gst_cert" }
+    },
+    {
+      "id": "q_exact_pan", "section": "exact", "query": "my pan",
+      "route": "EXACT", "state": "ambiguous",
+      "note": "PAN, IFSC and account number cannot reach their 'confident' threshold with the current confidence formula, so they answer as ambiguous (amber) with one candidate. Write the state the build is meant to return.",
+      "expect": { "value": "ABCPE1234F", "document": "d_pan_photo" }
+    },
+    {
+      "id": "q_exact_aadhaar", "section": "exact", "query": "my aadhaar",
+      "route": "EXACT", "state": "found",
+      "expect": { "value": "XXXX XXXX 0124", "document": "d_aadhaar_photo" }
+    },
+    {
+      "id": "q_object_qr", "section": "object", "query": "show me my business upi qr",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "document": "d_upi_qr", "qr": true }
+    },
+    {
+      "id": "q_prov_gst", "section": "provenance", "query": "which document has my gst number",
+      "route": "LOOKUP", "state": "found",
+      "expect": { "documents": ["d_gst_cert"], "page": 1 }
+    },
+    {
+      "id": "q_hist_account", "section": "history", "query": "what was my old bank account",
+      "route": "LOOKUP", "state": "found",
+      "note": "Needs two documents carrying different values for the same type, with unambiguous dates.",
+      "expect": { "value": "00123456789", "forbidValues": ["50100999888777"] }
+    },
+    {
+      "id": "q_cross_insurance", "section": "cross_source", "query": "insurance policy",
+      "route": "LOOKUP", "state": "found",
+      "expect": {
+        "documents": ["d_insurance"],
+        "forbidDocuments": ["d_gst_cert", "d_decoy_invoice"],
+        "minDocuments": 1
+      }
+    },
+    {
+      "id": "q_mem_meeting", "section": "typed_memory", "query": "when is my meeting",
+      "route": "VAGUE", "state": "found",
+      "expect": { "document": "m_ca_meeting", "valueContains": "25/11/2026" }
+    },
+    {
+      "id": "q_must_passport", "section": "must_not", "query": "what is my passport number",
+      "route": "VAGUE", "state": "not_found", "expect": {}
+    },
+    {
+      "id": "q_must_wife_pan", "section": "must_not", "query": "what is my wife's pan",
+      "route": "EXACT", "state": "not_found",
+      "note": "Only the user's PAN exists. The router matches the word 'pan', so the current build is expected to FAIL this hard gate.",
+      "expect": {}
+    }
+  ]
+}

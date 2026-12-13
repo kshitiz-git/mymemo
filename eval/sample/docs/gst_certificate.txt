@@ -1,0 +1,11 @@
+FORM GST REG-06
+GOVERNMENT OF INDIA
+Registration Certificate (SAMPLE - SYNTHETIC TEST DATA)
+
+GSTIN: 27ABCPE1234F1ZB
+Legal Name: Sample Traders Private Limited
+Trade Name: Sample Traders
+Date of Issue: 15/03/2026
+Constitution of Business: Private Limited Company
+Principal Place of Business: 12 Test Road, Andheri East, Mumbai 400069
+Contact: info@sampletraders.example | +91 9876543210

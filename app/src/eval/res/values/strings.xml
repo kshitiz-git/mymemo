@@ -1,0 +1,4 @@
+<resources>
+    <!-- The evaluation copy (made-up documents only) shows a different name from the owner's app. -->
+    <string name="app_name">MyMemo Demo</string>
+</resources>

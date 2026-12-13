@@ -1,0 +1,8 @@
+STATE BANK OF INDIA
+Andheri East Branch, Mumbai
+Savings Account Passbook (SAMPLE - SYNTHETIC TEST DATA)
+
+Account Number: 00123456789
+IFSC Code: SBIN0001234
+Statement Date: 17/04/2023
+Account Holder: Sample Traders Private Limited

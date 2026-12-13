@@ -1,0 +1,7 @@
+SAMPLE GENERAL INSURANCE COMPANY (SYNTHETIC TEST DATA)
+Motor Insurance Policy Schedule
+
+Policy Number: TST-MOTOR-2025-778899
+Vehicle: Sample hatchback (test data)
+Policy Start Date: 25/10/2025
+Insured Declared Value: INR 450000

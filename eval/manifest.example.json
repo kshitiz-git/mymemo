@@ -1,0 +1,89 @@
+{
+  "note": "Structure of S:\\M0-eval\\manifest.json. Every value here is synthetic. Paths are relative to the corpus root. The real manifest lives outside the repository and is never committed. A runnable subset of this shape is in eval/sample/.",
+  "version": 1,
+  "documents": [
+    {
+      "id": "d_gst_cert",
+      "file": "docs/gst_certificate.pdf",
+      "bucket": "text_pdf",
+      "note": "Text-layer PDF. List EVERY identifier a person can read on the page: precision is measured against this list.",
+      "entities": [
+        { "type": "GSTIN", "value": "27ABCPE1234F1ZB" },
+        { "type": "DATE", "value": "15/03/2026" },
+        { "type": "PHONE", "value": "9876543210" }
+      ]
+    },
+    {
+      "id": "d_sbi_scan",
+      "file": "docs/sbi_passbook_scan.pdf",
+      "bucket": "scanned_pdf",
+      "entities": [
+        { "type": "ACCOUNT_NO", "value": "00123456789" },
+        { "type": "IFSC", "value": "SBIN0001234" }
+      ]
+    },
+    {
+      "id": "d_pan_photo",
+      "file": "docs/pan_card_glare.jpg",
+      "bucket": "photo",
+      "note": "Deliberately bad photo (glare, skew). A miss here is a recall bug; a wrong value is a product failure.",
+      "entities": [
+        { "type": "PAN", "value": "ABCPE1234F" }
+      ]
+    },
+    {
+      "id": "d_aadhaar_photo",
+      "file": "docs/aadhaar_skewed.jpg",
+      "bucket": "photo",
+      "note": "The product stores only the masked form. Give the full number here; the harness masks it before comparing.",
+      "entities": [
+        { "type": "AADHAAR", "value": "2345 6789 0124" }
+      ]
+    },
+    {
+      "id": "d_upi_qr",
+      "file": "docs/business_upi_qr.png",
+      "bucket": "qr",
+      "note": "QR codes are not entities. They are checked by an object query with expect.qr.",
+      "entities": []
+    },
+    {
+      "id": "d_upi_screenshot",
+      "file": "docs/upi_payment_confirmation.png",
+      "bucket": "screenshot",
+      "entities": []
+    },
+    {
+      "id": "d_insurance",
+      "file": "docs/insurance_policy.pdf",
+      "bucket": "text_pdf",
+      "entities": [
+        { "type": "GENERIC_POLICY", "value": "TST-LIFE-2026-004455" },
+        { "type": "DATE", "value": "21/01/2026" }
+      ]
+    },
+    {
+      "id": "d_notes",
+      "file": "docs/notes.txt",
+      "bucket": "text",
+      "entities": []
+    },
+    {
+      "id": "d_decoy_invoice",
+      "file": "docs/decoy_invoice.pdf",
+      "bucket": "decoy",
+      "note": "No extractable identifier. Any identifier extracted from a decoy lowers extraction precision.",
+      "entities": []
+    },
+    {
+      "id": "m_ca_meeting",
+      "memory": "Remember my meeting with the CA is on 25/11/2026 at 4 pm",
+      "category": "Notes",
+      "bucket": "typed_memory",
+      "note": "A typed memory goes through the same path as chat 'remember ...'. Use 'memory' instead of 'file'.",
+      "entities": [
+        { "type": "DATE", "value": "25/11/2026" }
+      ]
+    }
+  ]
+}

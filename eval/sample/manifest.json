@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "d_gst_2022",
+      "file": "docs/gst_certificate_2022.txt",
+      "bucket": "text",
+      "entities": [
+        { "type": "GSTIN", "value": "29ABCPE1234F1Z7" },
+        { "type": "DATE", "value": "20/08/2022" }
+      ]
+    },
+    {
+      "id": "d_gst",
+      "file": "docs/gst_certificate.txt",
+      "bucket": "text",
+      "entities": [
+        { "type": "GSTIN", "value": "27ABCPE1234F1ZB" },
+        { "type": "DATE", "value": "15/03/2026" },
+        { "type": "PHONE", "value": "9876543210" },
+        { "type": "EMAIL", "value": "info@sampletraders.example" }
+      ]
+    },
+    {
+      "id": "d_pan",
+      "file": "docs/pan_card.txt",
+      "bucket": "text",
+      "entities": [
+        { "type": "PAN", "value": "ABCPE1234F" },
+        { "type": "DATE", "value": "17/06/1985" }
+      ]
+    },
+    {
+      "id": "d_sbi_2023",
+      "file": "docs/sbi_passbook_2023.txt",
+      "bucket": "text",
+      "entities": [
+        { "type": "ACCOUNT_NO", "value": "00123456789" },
+        { "type": "IFSC", "value": "SBIN0001234" },
+        { "type": "DATE", "value": "17/04/2023" }
+      ]
+    },
+    {
+      "id": "d_hdfc_2025",
+      "file": "docs/hdfc_statement_2025.txt",
+      "bucket": "text",
+      "entities": [
+        { "type": "ACCOUNT_NO", "value": "50100999888777" },
+        { "type": "IFSC", "value": "HDFC0001234" },
+        { "type": "DATE", "value": "18/09/2025" }
+      ]
+    },
+    {
+      "id": "d_life",
+      "file": "docs/insurance_life_policy.txt",
+      "bucket": "text",
+      "entities": [
+        { "type": "GENERIC_POLICY", "value": "TST-LIFE-2026-004455" },
+        { "type": "DATE", "value": "21/01/2026" }
+      ]
+    },
+    {
+      "id": "d_motor",
+      "file": "docs/insurance_motor_policy.txt",
+      "bucket": "text",
+      "entities": [
+        { "type": "GENERIC_POLICY", "value": "TST-MOTOR-2025-778899" },
+        { "type": "DATE", "value": "25/10/2025" }
+      ]
+    },
+    {
+      "id": "d_decoy_cafe",
+      "file": "docs/decoy_cafe_bill.txt",
+      "bucket": "decoy",
+      "entities": []
+    },
+    {
+      "id": "m_meeting",
+      "memory": "Remember my meeting with the CA is on 25/11/2026 at 4 pm at his Andheri office",
+      "category": "Notes",
+      "bucket": "typed_memory",
+      "entities": [
+        { "type": "DATE", "value": "25/11/2026" }
+      ]
+    },
+    {
+      "id": "m_locker",
+      "memory": "Remember the office locker key is kept in the red notebook in the left drawer",
+      "category": "Notes",
+      "bucket": "typed_memory",
+      "entities": []
+    }
+  ]
+}

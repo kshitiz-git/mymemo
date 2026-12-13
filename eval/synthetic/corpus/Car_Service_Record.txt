@@ -1,0 +1,17 @@
+SAI AUTO CARE - VEHICLE SERVICE RECORD
+
+Baner Road, Pune
+Owner: Rohan Suresh Mehta
+Vehicle: Hyundai i20 Sportz (Petrol)
+Registration No.: MH12 QZ 4721
+
+Date        Odometer (km)  Service                       Job Card   Amount (Rs.)
+--------------------------------------------------------------------------------
+12/05/2025         12,480  1st free service              JC-2051            0.00
+18/11/2025         21,030  2nd service, oil + filters    JC-2377        4,860.00
+22/04/2026         29,870  3rd service, brake pads       JC-2644        9,420.00
+28/10/2026         38,415  4th service, oil + AC filter  JC-2931        5,310.00
+
+Last Service: 28/10/2026 at 38,415 km
+Next Service Due: 28/04/2027 or 48,400 km, whichever comes first
+Next service is the 5th service. SAMPLE - SYNTHETIC TEST DATA. Every name and number in this document is invented.

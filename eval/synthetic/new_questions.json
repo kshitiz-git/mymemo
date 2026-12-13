@@ -1,0 +1,14 @@
+[
+  {"id": "n1", "question": "How much is my broadband bill for November 2026?", "lang": "en", "kind": "number",
+   "expected_any": ["1,652", "1652"], "forbidden_any": ["1,180"], "source_file": "Broadband_Bill_Nov2026.pdf"},
+  {"id": "n2", "question": "When does my PUC certificate expire?", "lang": "en", "kind": "exact",
+   "expected_any": ["23/11/2027", "23 november 2027", "november 23, 2027", "23-11-2027"], "source_file": "PUC_Certificate_Nov2026.jpg"},
+  {"id": "n3", "question": "What is my PUC certificate number?", "lang": "en", "kind": "exact",
+   "expected_any": ["puc/mh12/2026/0098431"], "source_file": "PUC_Certificate_Nov2026.jpg"},
+  {"id": "n4", "question": "What is the total amount of my latest broadband bill?", "lang": "en", "kind": "number",
+   "expected_any": ["1,652", "1652"], "forbidden_any": ["1,180"], "source_file": "Broadband_Bill_Nov2026.pdf"},
+  {"id": "n5", "question": "Which document did I add most recently?", "lang": "en", "kind": "fact",
+   "expected_any": ["puc", "broadband_bill_nov2026", "broadband bill"], "source_file": "Broadband_Bill_Nov2026.pdf;PUC_Certificate_Nov2026.jpg"},
+  {"id": "n6", "question": "mere PUC certificate ki validity kab tak hai", "lang": "hinglish", "kind": "exact",
+   "expected_any": ["23/11/2027", "23 november 2027", "november 23, 2027", "23-11-2027"], "source_file": "PUC_Certificate_Nov2026.jpg"}
+]
